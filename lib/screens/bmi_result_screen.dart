@@ -60,7 +60,7 @@ class BmiResultScreen extends StatelessWidget {
                         ),
                       ),
                       Text(
-                        arg.calculateBmi.toString(),
+                        arg.calculateBmi.toStringAsFixed(1),
                         style: TextStyle(
                           color: Color(0xffffffff),
                           fontSize: 60,

@@ -11,10 +11,13 @@ class CustomBottom extends StatelessWidget {
   final String bottomText;
   @override
   Widget build(BuildContext context) {
-    return MaterialButton(
-      height: 90,
+    return ElevatedButton(
       onPressed: onPressed,
-      color: Color.fromARGB(255, 179, 49, 49),
+      style: ElevatedButton.styleFrom(
+        backgroundColor: Color.fromARGB(255, 179, 49, 49),
+        fixedSize: Size(.infinity, 90),
+        shape: BeveledRectangleBorder(),
+      ),
       child: Text(
         bottomText,
         style: TextStyle(

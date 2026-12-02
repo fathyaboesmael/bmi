@@ -14,7 +14,7 @@ class BmiModel {
     required this.weight,
   });
 
-  double get calculateBmi => (weight / pow(height / 100, 2)).roundToDouble();
+  double get calculateBmi => (weight / pow(height / 100, 2));
 
   String get resultBmi {
     if (calculateBmi < 18.5) {

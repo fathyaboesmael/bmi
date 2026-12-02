@@ -1,4 +1,4 @@
 abstract final class AppRoutes {
-  static String bmiHomeScreen = '/BmiHomeScreen';
-  static String bmiResultScreen = '/BmiResultScreen';
+  static const String bmiHomeScreen = '/BmiHomeScreen';
+  static const String bmiResultScreen = '/BmiResultScreen';
 }

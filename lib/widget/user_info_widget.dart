@@ -23,7 +23,7 @@ class UserInfo extends StatelessWidget {
         borderRadius: BorderRadius.circular(24),
       ),
       child: Column(
-        spacing: 15,
+        spacing: 10,
         children: [
           Text(
             weightOrHeight,
@@ -44,26 +44,21 @@ class UserInfo extends StatelessWidget {
           Row(
             mainAxisAlignment: .spaceAround,
             children: [
-              Container(
-                decoration: BoxDecoration(
-                  color: Color.fromARGB(255, 94, 84, 84),
-                  borderRadius: BorderRadius.circular(50),
-                ),
-                child: IconButton(
-                  onPressed: onPressedMinimize,
-                  icon: Icon(Icons.remove, color: Color(0xffffffff)),
-                ),
+              FloatingActionButton(
+                heroTag: null,
+
+                backgroundColor: Color(0xff8B8C9E),
+                shape: CircleBorder(),
+
+                onPressed: onPressedMinimize,
+                child: Icon(Icons.remove, color: Color(0xffffffff)),
               ),
-              Container(
-                decoration: BoxDecoration(
-                  color: Color.fromARGB(255, 94, 84, 84),
-                  borderRadius: BorderRadius.circular(50),
-                ),
-                child: IconButton(
-                  onPressed: onPressedPlus,
-                  icon: Icon(Icons.add, color: Color(0xffffffff)),
-                  color: Color(0xff8B8C9E),
-                ),
+              FloatingActionButton(
+                heroTag: null,
+                backgroundColor: Color(0xff8B8C9E),
+                onPressed: onPressedPlus,
+                shape: CircleBorder(),
+                child: Icon(Icons.add, color: Color(0xffffffff)),
               ),
             ],
           ),
